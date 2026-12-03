@@ -36,3 +36,11 @@ python attendance.py
 ## Project Team
 
 This project was developed as part of an academic project at Bennett University.
+
+| Name | Roll Number |
+|---|---|
+| Shahir Uzzama | S26CSEU3085 |
+| Mohammad Arib | S26CSEU3611 |
+| Saurabhii Srivastav | S26CSEU2883 |
+| Nabisha | S26CSEU3612 |
+| Tushar | S26CSEU2921 |
