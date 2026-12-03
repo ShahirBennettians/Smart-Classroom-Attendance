@@ -1,0 +1,26 @@
+[
+    {
+        "name": "shahir",
+        "roll": "3085",
+        "attendance": [
+            "Present",
+            "Present"
+        ]
+    },
+    {
+        "name": "arib",
+        "roll": "3611",
+        "attendance": [
+            "Present",
+            "Present"
+        ]
+    },
+    {
+        "name": "kabir",
+        "roll": "3086",
+        "attendance": [
+            "Present",
+            "Present"
+        ]
+    }
+]
